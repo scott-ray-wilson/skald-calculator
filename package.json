@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@tanstack/react-router": "^1.170.46",
-    "@xyflow/react": "^12.12.1",
+    "@xyflow/react": "^13.0.3",
     "ajv": "^8.20.0",
     "clsx": "^2.1.1",
     "copy-to-clipboard": "^4.0.2",
