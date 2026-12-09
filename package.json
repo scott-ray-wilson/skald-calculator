@@ -12,16 +12,16 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-router": "^1.171.0",
     "@xyflow/react": "^12.12.1",
     "ajv": "^8.20.0",
     "clsx": "^2.1.1",
     "copy-to-clipboard": "^4.0.2",
     "react": "^19.3.1",
-    "react-aria-components": "^1.22.1",
+    "react-aria-components": "^1.23.0",
     "react-dom": "^19.3.1",
     "react-error-boundary": "^6.1.6",
-    "tailwind-merge": "^3.7.2",
+    "tailwind-merge": "^3.7.3",
     "use-debounce": "^10.1.1",
     "zustand": "^5.1.0"
   },
